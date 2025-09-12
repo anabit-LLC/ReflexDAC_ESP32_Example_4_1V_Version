@@ -1,6 +1,6 @@
 /********************************************************************************************************
 This example Arduino sketch is meant to work with Anabit's Reflex DAC 14 Bit 4.096V 2MSPS bipolar output
-Product link: 
+Product link: https://anabit.co/products/reflex-dac
 This example sketch demonstrates how to output 4 different voltage patterns from the 14 bit DAC. 
 The sketch is specically designed for ESP32 based arduino profiles and utilizes fast pin changes
 specific to the ESP32. It makes quick changes on the chip select pin used for SPI 
